@@ -1,6 +1,10 @@
 {
   "data": [
     {
+      "date": "2026-12-07",
+      "volume": 217754924
+    },
+    {
       "date": "2026-12-06",
       "volume": 216370121
     },
@@ -4197,8 +4201,8 @@
       "volume": 196202676
     }
   ],
-  "lastUpdated": "2026-12-06T23:12:20.483Z",
-  "totalRecords": 1049,
+  "lastUpdated": "2026-12-07T07:42:45.223Z",
+  "totalRecords": 1050,
   "source": "Jupiter v1/market-stats API",
   "tokens": [
     "So11111111111111111111111111111111111111112",
